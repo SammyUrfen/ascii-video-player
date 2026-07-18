@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test / type caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Envs (conda env lives under miniconda3/envs; a local venv should never be committed)
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Media scratch — don't commit sample clips / recordings
+*.mp4
+*.mkv
+*.webm
+*.mov
+!tests/**/*.mp4
+
+# Serena session tooling (not part of the project)
+.serena/

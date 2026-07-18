@@ -1,0 +1,18 @@
+# Conda environment for ascii-video-player.
+#   mamba env create -f environment.yml     # or: conda env create -f environment.yml
+#   conda activate ascii-video-player
+#   pip install -e . --no-deps              # install the package itself (console scripts)
+#
+# System requirement (NOT installable here): ffmpeg / ffprobe / ffplay must be on PATH.
+name: ascii-video-player
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=1.26
+  - pytest>=8
+  - ruff>=0.6
+  - mypy>=1.11
+  # Tier-2 in-process audio (Phase 4) — uncomment when you get there:
+  # - python-sounddevice
+  # - portaudio
